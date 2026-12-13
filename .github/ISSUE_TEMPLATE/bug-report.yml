@@ -26,16 +26,16 @@ body:
   - type: textarea
     id: snap-info
     attributes:
-      label: Output of `snap info blockbench-snapcraft`
-      description: Please run `snap info blockbench-snapcraft` in a terminal and paste the output here. This will be automatically formatted into code, so no need for backticks.
+      label: Output of `snap info logisim-evolution-snapcraft`
+      description: Please run `snap info logisim-evolution-snapcraft` in a terminal and paste the output here. This will be automatically formatted into code, so no need for backticks.
       render: shell
     validations:
       required: true
   - type: textarea
     id: snap-connections
     attributes:
-      label: Output of `snap connections blockbench-snapcraft`
-      description: Please run `snap connections blockbench-snapcraft` in a terminal and paste the output here. This will be automatically formatted into code, so no need for backticks.
+      label: Output of `snap connections logisim-evolution-snapcraft`
+      description: Please run `snap connections logisim-evolution-snapcraft` in a terminal and paste the output here. This will be automatically formatted into code, so no need for backticks.
       render: shell
     validations:
       required: true
